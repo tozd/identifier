@@ -24,8 +24,6 @@ var ErrInvalidIdentifier = errors.Base("invalid identifier")
 var idRegex = regexp.MustCompile(`^[123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz]{22}$`)
 
 // Identifier is a 128-bit identifier.
-//
-//nolint:recvcheck
 type Identifier [16]byte
 
 // String encodes Identifier value into a string using base 58 encoding.

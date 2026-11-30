@@ -5,7 +5,7 @@
   "description": "Readable global identifiers.",
   "license": "Apache-2.0",
   "engines": {
-    "node": ">=22"
+    "node": ">=24"
   },
   "repository": {
     "type": "git",

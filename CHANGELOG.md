@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Go 1.27 or newer is required.
+- node 24 or newer is required.
+
 ## [0.8.2] - 2026-04-23
 
 ### Changed

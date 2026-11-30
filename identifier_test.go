@@ -18,7 +18,7 @@ import (
 func TestFromUUID(t *testing.T) {
 	t.Parallel()
 
-	for i := 0; i < 100000; i++ {
+	for range 100000 {
 		u := uuid.New()
 		i := identifier.UUID(u)
 		assert.Len(t, i, 16)
@@ -34,7 +34,7 @@ func TestFromUUID(t *testing.T) {
 func TestNew(t *testing.T) {
 	t.Parallel()
 
-	for i := 0; i < 100000; i++ {
+	for range 100000 {
 		i := identifier.New()
 		assert.Len(t, i, 16)
 		s := i.String()
